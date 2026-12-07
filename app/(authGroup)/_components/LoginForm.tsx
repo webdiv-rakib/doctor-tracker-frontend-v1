@@ -30,7 +30,7 @@ export default function LoginForm() {
 
   useEffect(() => {
     if (state.success) {
-      router.push("/doctors");
+      router.push("/dashboard");
       router.refresh();
     }
   }, [state.success, router]);
