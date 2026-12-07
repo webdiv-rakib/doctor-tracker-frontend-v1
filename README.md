@@ -30,16 +30,19 @@ Doctor Tracker is a secure, full-stack clinical administration web application d
 Install dependencies:
 
 Bash
-pnpm install
+-pnpm install
+
 Configure environment variables:
 Copy .env.example to .env and fill in your backend API URL and secrets:
 
 Bash
-cp .env.example .env
+-cp .env.example .env
+
+
 Run the development server:
 
 Bash
-pnpm dev
+-pnpm dev
 Open http://localhost:3000 in your browser.
 
 System Architecture
